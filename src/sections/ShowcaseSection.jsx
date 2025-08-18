@@ -51,12 +51,10 @@ const ShowcaseSection = () => {
             </div>
             <div className="text-content">
               <h2>
-                On-Demand Rides Made Simple with a Powerful, User-Friendly App
-                called Ryde
+                University Lincoln Competition Students
               </h2>
               <p className="text-white-50 md:text-xl">
-                An app built with React Native, Expo, & TailwindCSS for a fast,
-                user-friendly experience.
+                Builded an App that will help disable people with their disabilities to get around the online shopping.
               </p>
             </div>
           </div>
@@ -68,13 +66,13 @@ const ShowcaseSection = () => {
                   alt="Library Management Platform"
                 />
               </div>
-              <h2>Library Management Platform</h2>
+              <h2>Made Zoom Clone</h2>
             </div>
             <div className="project" ref={project3Ref}>
               <div className="image-wrapper bg-[#ffefeb]">
                 <img src="/images/project3.png" alt="YC Directory" />
               </div>
-              <h2>YC Directory - A Startup Showcase App</h2>
+              <h2>Made Iztmivekov - Online Resturant App - Next JS and React</h2>
             </div>
           </div>
         </div>
